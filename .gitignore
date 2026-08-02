@@ -1,0 +1,22 @@
+# Maven build output
+**/target/
+
+# Java compiled files
+*.class
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+.settings/
+.classpath
+.project
+
+# Logs
+*.log
+
+# Maven release-generated files
+release.properties
+pom.xml.releaseBackup
+
+/xueting-thesis-event-juhe/keyid.txt

@@ -1,0 +1,1 @@
+This is a harmless research package for a master's thesis. For educational purposes only. The package name has been intentionally selected so that no one will accidentally use this package.
